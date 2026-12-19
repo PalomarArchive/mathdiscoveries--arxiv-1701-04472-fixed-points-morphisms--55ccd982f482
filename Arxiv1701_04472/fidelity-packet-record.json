@@ -1,0 +1,56 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "519d9acb600fb4691ed1731104b520a0d3ad2114eb71e758f7aa18ab2eebfe7b",
+    "lake-manifest.json": "a42d72d72f59963c1118a2cb9a61389329c4bafcfbadc2347068246607e165bf",
+    "lakefile.toml": "90c6c073042bbfe7d0fe598a1a03f26724429b20be698e9cdabbd6d09ba318df",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "a5d669f2ca2983debb5918bcb70cf7b6d340e8e3961a110957f33dc7f7a3dd1d",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "Arxiv1701_04472.archTheta",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "kind": "modulo_operator"
+      }
+    ],
+    "nonvacuity": {
+      "Arxiv1701_04472.arch_aperiodic": "True",
+      "Arxiv1701_04472.arch_chain_step": "∃ (i : ℕ), True",
+      "Arxiv1701_04472.arch_column": "∃ (n : ℕ), True",
+      "Arxiv1701_04472.arch_excludes_phi": "True",
+      "Arxiv1701_04472.arch_fixed": "True",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "True",
+      "Arxiv1701_04472.arch_isGeneratedBy": "True",
+      "Arxiv1701_04472.arch_not_sturmian": "True",
+      "Arxiv1701_04472.arch_primitive": "True",
+      "Arxiv1701_04472.arch_transport": "∃ (x : List Bool) (y : List Bool) (_ : Arxiv1701_04472.ArchStep x y), True",
+      "Arxiv1701_04472.im_anti": "∃ (t : Arxiv1701_04472.Antimorphism) (s : List Bool), True",
+      "Arxiv1701_04472.not_conjecture_9": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "Arxiv1701_04472.arch_aperiodic": "c918332f7b348362a9ffe71289e202ff2ca01cd64a4ffa473b9e276abcbb5cf8",
+      "Arxiv1701_04472.arch_chain_step": "193660ecfe314cc595dfbe952f983c554b54a00b4aa854385199d6a20e8160ec",
+      "Arxiv1701_04472.arch_column": "780ac9aa84bee62e63647697fb35f31fcc948c945ba5ec9a040094a7898942e8",
+      "Arxiv1701_04472.arch_excludes_phi": "b74ca8045d35f277413cd399719c0c2cece4ddfaa3efe56b0ef02552001095d9",
+      "Arxiv1701_04472.arch_fixed": "aa7a0bf452654857cf1961d1f9e0665f4e15629675c8d3bd38f3ee5d412b7204",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "5e1b50f4e3f202c676870e7b264de03cf9c5c81c08106952a6fddfd85c315ac3",
+      "Arxiv1701_04472.arch_isGeneratedBy": "f68a50078c9acbbc3e363130074df3129cd8582849ba23a807b22a69694030de",
+      "Arxiv1701_04472.arch_not_sturmian": "b3c3452a45a4e03032d4dc4cc80cfe2f0bd1095f9cb3f342607ffa577257f333",
+      "Arxiv1701_04472.arch_primitive": "7f0d627dfe31cd3ead00b6b6292d46bbf2f7c9f4eee4ab8725b650e614708f9c",
+      "Arxiv1701_04472.arch_transport": "0abdbf74e91cd6eec6729df16f01f32d439cd320ffacf566ee554410cea86a4c",
+      "Arxiv1701_04472.im_anti": "c2b128b7d06713d7a835bd727c958afe978ade3b575679b0ab6d6e163ae375a7",
+      "Arxiv1701_04472.not_conjecture_9": "f97f0d4aa7e4f39312d36852bc62dffb04803dc65c01347c227182337b53699f"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "Arxiv1701_04472"
+}

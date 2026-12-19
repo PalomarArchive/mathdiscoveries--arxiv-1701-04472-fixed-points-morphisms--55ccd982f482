@@ -1,0 +1,1223 @@
+{
+  "status": "PASS",
+  "verify_file": "Arxiv1701_04472/Verify.lean",
+  "print_axioms_statements": 12,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "Arxiv1701_04472.archTheta",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 12,
+    "exact_lean_claims": 12,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 12,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "Arxiv1701_04472",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "Arxiv1701_04472/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "b94dc5aa2159781c40274198c5e780eba2e2a5d6fae73228d73a9758f057e8a7",
+  "per_file_sha256": {
+    "Arxiv1701_04472.lean": "2d2c26a8fcee854b56a3eb3246c365cbe500425d34c06f63b17d92ea3ab78d54",
+    "Arxiv1701_04472/Basic.lean": "5a4590919eb40298d2fabaeff21e558c29551a507d03806dc7a8a2482676ce88",
+    "Arxiv1701_04472/Defs.lean": "98c03c5dfc3bc9da6cbd0d108179b3039da1c6fcc34f4cd0e0a41424f7f47c46",
+    "Arxiv1701_04472/Sanity.lean": "31e1c78024f8a9086334ff62591f50783eca583b691b8cb71bf50dc3ff5fb925",
+    "Arxiv1701_04472/Verify.lean": "9c5a577a2d2eed1806586800a3e8750ccac6da60d546c7cd5b01cdd1a3caa2cc"
+  },
+  "inputs_sha256": {
+    "Arxiv1701_04472/Verify.lean": "9c5a577a2d2eed1806586800a3e8750ccac6da60d546c7cd5b01cdd1a3caa2cc",
+    "Arxiv1701_04472.lean": "2d2c26a8fcee854b56a3eb3246c365cbe500425d34c06f63b17d92ea3ab78d54",
+    "Arxiv1701_04472/Basic.lean": "5a4590919eb40298d2fabaeff21e558c29551a507d03806dc7a8a2482676ce88",
+    "Arxiv1701_04472/Defs.lean": "98c03c5dfc3bc9da6cbd0d108179b3039da1c6fcc34f4cd0e0a41424f7f47c46",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a42d72d72f59963c1118a2cb9a61389329c4bafcfbadc2347068246607e165bf"
+  },
+  "per_file_code_signatures": {
+    "Arxiv1701_04472.lean": {
+      "code_sha256": "4165719681699ab1911d0abcbfa487c05286238857edae4df663f2b698eac12e",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv1701_04472/Basic.lean": {
+      "code_sha256": "efa4c6303683feea5178a317a03d272b38da282ac3636590fb13c40f8468dfa2",
+      "code_lines": 602,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          137,
+          false,
+          "mod_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          172,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "mod_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          551,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ],
+        [
+          581,
+          false,
+          "decl_doc"
+        ],
+        [
+          591,
+          false,
+          "decl_doc"
+        ],
+        [
+          593,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv1701_04472/Defs.lean": {
+      "code_sha256": "5b35c1fbf4b7607cdbed72e4445f58b583e47a29e7fdb2a3f3e3ce32e7d9756f",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv1701_04472/Sanity.lean": {
+      "code_sha256": "746974711d6e93d9316a24692af37d294391961d911f3b87483f12af1e7201d4",
+      "code_lines": 605,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "mod_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "Arxiv1701_04472/Verify.lean": {
+      "code_sha256": "eefb0830582ee29b75bf0764f1aa1e4c99b21c9031c0e21f6bf559badff91cbc",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "a42d72d72f59963c1118a2cb9a61389329c4bafcfbadc2347068246607e165bf",
+    "lakefile.toml": "90c6c073042bbfe7d0fe598a1a03f26724429b20be698e9cdabbd6d09ba318df"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "Arxiv1701_04472.Sanity.sanity_pos_archTheta",
+      "Arxiv1701_04472.Sanity.sanity_pos_wordPow",
+      "Arxiv1701_04472.Sanity.sanity_neg_phi",
+      "Arxiv1701_04472.Sanity.im_anti_nonvacuous",
+      "Arxiv1701_04472.Sanity.sanity_neg_isGeneratedBy",
+      "Arxiv1701_04472.Sanity.sanity_pos_applyMorphism",
+      "Arxiv1701_04472.Sanity.sanity_pos_archWord",
+      "Arxiv1701_04472.Sanity.sanity_neg_antimorphism",
+      "Arxiv1701_04472.Sanity.sanity_neg_aperiodic",
+      "Arxiv1701_04472.Sanity.sanity_pos_archStep",
+      "Arxiv1701_04472.Sanity.sanity_neg_applyMorphism",
+      "Arxiv1701_04472.Sanity.sanity_pos_isGeneratedBy",
+      "Arxiv1701_04472.Sanity.sanity_pos_eventuallyPeriodic",
+      "Arxiv1701_04472.Sanity.sanity_neg_antiApply",
+      "Arxiv1701_04472.Sanity.sanity_neg_pre",
+      "Arxiv1701_04472.Sanity.sanity_pos_antiApply",
+      "Arxiv1701_04472.Sanity.sanity_pos_archDelta",
+      "Arxiv1701_04472.Sanity.sanity_neg_isPrimitive",
+      "Arxiv1701_04472.Sanity.sanity_pos_isGeneralizedPseudostandard",
+      "Arxiv1701_04472.Sanity.sanity_neg_isStandardSturmian",
+      "Arxiv1701_04472.Sanity.sanity_pos_aperiodic",
+      "Arxiv1701_04472.Sanity.sanity_pos_antimorphism",
+      "Arxiv1701_04472.Sanity.sanity_neg_archChain",
+      "Arxiv1701_04472.Sanity.sanity_neg_isFixedPoint",
+      "Arxiv1701_04472.Sanity.sanity_neg_eventuallyPeriodic",
+      "Arxiv1701_04472.Sanity.sanity_neg_archH",
+      "Arxiv1701_04472.Sanity.sanity_pos_other",
+      "Arxiv1701_04472.Sanity.sanity_neg_archTheta",
+      "Arxiv1701_04472.Sanity.sanity_neg_archStep",
+      "Arxiv1701_04472.Sanity.sanity_pos_archChain",
+      "Arxiv1701_04472.Sanity.sanity_neg_other",
+      "Arxiv1701_04472.Sanity.sanity_pos_isStandardSturmian",
+      "Arxiv1701_04472.Sanity.sanity_neg_isClosure",
+      "Arxiv1701_04472.Sanity.sanity_neg_wordPow",
+      "Arxiv1701_04472.Sanity.sanity_pos_isPrimitive",
+      "Arxiv1701_04472.Sanity.sanity_pos_isPrefixOf",
+      "Arxiv1701_04472.Sanity.sanity_neg_isGeneralizedPseudostandard",
+      "Arxiv1701_04472.Sanity.sanity_neg_archDelta",
+      "Arxiv1701_04472.Sanity.arch_transport_nonvacuous",
+      "Arxiv1701_04472.Sanity.sanity_pos_archH",
+      "Arxiv1701_04472.Sanity.sanity_neg_isPrefixOf",
+      "Arxiv1701_04472.Sanity.sanity_pos_isFixedPoint",
+      "Arxiv1701_04472.Sanity.sanity_pos_phi",
+      "Arxiv1701_04472.Sanity.sanity_neg_archWord",
+      "Arxiv1701_04472.Sanity.sanity_pos_isClosure",
+      "Arxiv1701_04472.Sanity.sanity_pos_pre"
+    ],
+    "nonvacuous_witnesses": 2,
+    "positive_tests": 21,
+    "negative_tests": 21,
+    "errors": []
+  },
+  "declarations_verified": 12,
+  "axioms_stdout_sha256": "7f618670aa1f42ea39fad21a9f8a40ceb8e46cdb0658f18b95ae67bdb9e69042",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "Arxiv1701_04472.arch_primitive": "Arxiv1701_04472.IsPrimitive Arxiv1701_04472.archH",
+      "Arxiv1701_04472.arch_fixed": "Arxiv1701_04472.IsFixedPoint Arxiv1701_04472.archH Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_column": "∀ (n : Nat),   And (Eq (Arxiv1701_04472.archWord (instHMul.hMul 14 n)) (Arxiv1701_04472.archWord n))     (Eq (Arxiv1701_04472.archWord (instHAdd.hAdd (instHMul.hMul 14 n) 7)) (Arxiv1701_04472.archWord n).not)",
+      "Arxiv1701_04472.arch_aperiodic": "Arxiv1701_04472.Aperiodic Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_not_sturmian": "Not (Arxiv1701_04472.IsStandardSturmian Arxiv1701_04472.archWord)",
+      "Arxiv1701_04472.arch_excludes_phi": "Not   (Exists fun k =>     And (instLENat.le 1 k) (Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) Arxiv1701_04472.archWord))",
+      "Arxiv1701_04472.im_anti": "∀ (t : Arxiv1701_04472.Antimorphism) (s : List Bool),   Eq (Arxiv1701_04472.antiApply (Arxiv1701_04472.other t) (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH s))     (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH (Arxiv1701_04472.antiApply t s))",
+      "Arxiv1701_04472.arch_transport": "∀ (x y : List Bool),   Arxiv1701_04472.ArchStep x y →     Arxiv1701_04472.ArchStep (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH x)       (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH y)",
+      "Arxiv1701_04472.arch_chain_step": "∀ (i : Nat),   And     (instLENat.le (Arxiv1701_04472.archChain (instHAdd.hAdd i 1)).length       (instHMul.hMul 2 (Arxiv1701_04472.archChain i).length))     (Arxiv1701_04472.IsClosure (Arxiv1701_04472.archTheta (instHAdd.hAdd i 1))       (instHAppendOfAppend.hAppend (Arxiv1701_04472.archChain i) (List.cons Bool.true List.nil))       (Arxiv1701_04472.archChain (instHAdd.hAdd i 1)))",
+      "Arxiv1701_04472.arch_isGeneratedBy": "Arxiv1701_04472.IsGeneratedBy Arxiv1701_04472.archDelta Arxiv1701_04472.archTheta Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "Arxiv1701_04472.IsGeneralizedPseudostandard Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.not_conjecture_9": "Not   (∀ (u : Nat → Bool),     Arxiv1701_04472.IsGeneralizedPseudostandard u →       Arxiv1701_04472.Aperiodic u →         Not (Arxiv1701_04472.IsStandardSturmian u) →           (Exists fun f => And (Arxiv1701_04472.IsPrimitive f) (Arxiv1701_04472.IsFixedPoint f u)) →             Exists fun k => And (instLENat.le 1 k) (Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) u))"
+    },
+    "verify_axiom_queries_count": 12,
+    "trusted_definition_surface": [
+      "Arxiv1701_04472.Antimorphism (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.Antimorphism.E (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.Antimorphism.R (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.Antimorphism.casesOn (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.Antimorphism.rec (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.Aperiodic (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.ArchStep (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.EventuallyPeriodic (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsClosure (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsGeneralizedPseudostandard (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsGeneratedBy (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsPrefixOf (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsPrimitive (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.IsStandardSturmian (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.antiApply (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.antiApply.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.applyMorphism (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.applyMorphism._f (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.applyMorphism.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archChain (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archChain._f (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archChain.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archDelta (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archH (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archTheta (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archTheta.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.archWord (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.other (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.other.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.phi (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.phi.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.pre (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.pre._f (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.pre.match_1 (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.wordPow (Arxiv1701_04472.Defs)",
+      "Arxiv1701_04472.wordPow._f (Arxiv1701_04472.Defs)"
+    ],
+    "custom_definition_count": 37,
+    "spec_comparator_checked": 49,
+    "spec_comparator_theorems_checked": 12,
+    "spec_comparator_definitions_checked": 37,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "Arxiv1701_04472.arch_primitive": "Arxiv1701_04472.IsPrimitive Arxiv1701_04472.archH",
+      "Arxiv1701_04472.arch_fixed": "Arxiv1701_04472.IsFixedPoint Arxiv1701_04472.archH Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_column": "∀ (n : ℕ), Arxiv1701_04472.archWord (14 * n) = Arxiv1701_04472.archWord n ∧ Arxiv1701_04472.archWord (14 * n + 7) = !Arxiv1701_04472.archWord n",
+      "Arxiv1701_04472.arch_aperiodic": "Arxiv1701_04472.Aperiodic Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_not_sturmian": "¬Arxiv1701_04472.IsStandardSturmian Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_excludes_phi": "¬∃ (k : ℕ), 1 ≤ k ∧ Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.im_anti": "∀ (t : Arxiv1701_04472.Antimorphism) (s : List Bool), Arxiv1701_04472.antiApply (Arxiv1701_04472.other t) (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH s) = Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH (Arxiv1701_04472.antiApply t s)",
+      "Arxiv1701_04472.arch_transport": "∀ (x y : List Bool), Arxiv1701_04472.ArchStep x y → Arxiv1701_04472.ArchStep (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH x) (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH y)",
+      "Arxiv1701_04472.arch_chain_step": "∀ (i : ℕ), (Arxiv1701_04472.archChain (i + 1)).length ≤ 2 * (Arxiv1701_04472.archChain i).length ∧ Arxiv1701_04472.IsClosure (Arxiv1701_04472.archTheta (i + 1)) (Arxiv1701_04472.archChain i ++ [true]) (Arxiv1701_04472.archChain (i + 1))",
+      "Arxiv1701_04472.arch_isGeneratedBy": "Arxiv1701_04472.IsGeneratedBy Arxiv1701_04472.archDelta Arxiv1701_04472.archTheta Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "Arxiv1701_04472.IsGeneralizedPseudostandard Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.not_conjecture_9": "¬∀ (u : ℕ → Bool), Arxiv1701_04472.IsGeneralizedPseudostandard u → Arxiv1701_04472.Aperiodic u → ¬Arxiv1701_04472.IsStandardSturmian u → (∃ (f : Bool → List Bool), Arxiv1701_04472.IsPrimitive f ∧ Arxiv1701_04472.IsFixedPoint f u) → ∃ (k : ℕ), 1 ≤ k ∧ Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) u"
+    },
+    "statement_sha256": {
+      "Arxiv1701_04472.arch_primitive": "7f0d627dfe31cd3ead00b6b6292d46bbf2f7c9f4eee4ab8725b650e614708f9c",
+      "Arxiv1701_04472.arch_fixed": "aa7a0bf452654857cf1961d1f9e0665f4e15629675c8d3bd38f3ee5d412b7204",
+      "Arxiv1701_04472.arch_column": "780ac9aa84bee62e63647697fb35f31fcc948c945ba5ec9a040094a7898942e8",
+      "Arxiv1701_04472.arch_aperiodic": "c918332f7b348362a9ffe71289e202ff2ca01cd64a4ffa473b9e276abcbb5cf8",
+      "Arxiv1701_04472.arch_not_sturmian": "b3c3452a45a4e03032d4dc4cc80cfe2f0bd1095f9cb3f342607ffa577257f333",
+      "Arxiv1701_04472.arch_excludes_phi": "b74ca8045d35f277413cd399719c0c2cece4ddfaa3efe56b0ef02552001095d9",
+      "Arxiv1701_04472.im_anti": "c2b128b7d06713d7a835bd727c958afe978ade3b575679b0ab6d6e163ae375a7",
+      "Arxiv1701_04472.arch_transport": "0abdbf74e91cd6eec6729df16f01f32d439cd320ffacf566ee554410cea86a4c",
+      "Arxiv1701_04472.arch_chain_step": "193660ecfe314cc595dfbe952f983c554b54a00b4aa854385199d6a20e8160ec",
+      "Arxiv1701_04472.arch_isGeneratedBy": "f68a50078c9acbbc3e363130074df3129cd8582849ba23a807b22a69694030de",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "5e1b50f4e3f202c676870e7b264de03cf9c5c81c08106952a6fddfd85c315ac3",
+      "Arxiv1701_04472.not_conjecture_9": "f97f0d4aa7e4f39312d36852bc62dffb04803dc65c01347c227182337b53699f"
+    },
+    "binders": {
+      "Arxiv1701_04472.arch_primitive": 0,
+      "Arxiv1701_04472.arch_fixed": 0,
+      "Arxiv1701_04472.arch_column": 1,
+      "Arxiv1701_04472.arch_aperiodic": 0,
+      "Arxiv1701_04472.arch_not_sturmian": 0,
+      "Arxiv1701_04472.arch_excludes_phi": 0,
+      "Arxiv1701_04472.im_anti": 2,
+      "Arxiv1701_04472.arch_transport": 3,
+      "Arxiv1701_04472.arch_chain_step": 1,
+      "Arxiv1701_04472.arch_isGeneratedBy": 0,
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": 0,
+      "Arxiv1701_04472.not_conjecture_9": 0
+    },
+    "witness_coverage": {
+      "Arxiv1701_04472.arch_primitive": "inapplicable",
+      "Arxiv1701_04472.arch_fixed": "inapplicable",
+      "Arxiv1701_04472.arch_column": "inapplicable",
+      "Arxiv1701_04472.arch_aperiodic": "inapplicable",
+      "Arxiv1701_04472.arch_not_sturmian": "inapplicable",
+      "Arxiv1701_04472.arch_excludes_phi": "inapplicable",
+      "Arxiv1701_04472.im_anti": "required",
+      "Arxiv1701_04472.arch_transport": "required",
+      "Arxiv1701_04472.arch_chain_step": "inapplicable",
+      "Arxiv1701_04472.arch_isGeneratedBy": "inapplicable",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "inapplicable",
+      "Arxiv1701_04472.not_conjecture_9": "inapplicable"
+    },
+    "nonvacuity": {
+      "Arxiv1701_04472.arch_primitive": "True",
+      "Arxiv1701_04472.arch_fixed": "True",
+      "Arxiv1701_04472.arch_column": "∃ (n : ℕ), True",
+      "Arxiv1701_04472.arch_aperiodic": "True",
+      "Arxiv1701_04472.arch_not_sturmian": "True",
+      "Arxiv1701_04472.arch_excludes_phi": "True",
+      "Arxiv1701_04472.im_anti": "∃ (t : Arxiv1701_04472.Antimorphism) (s : List Bool), True",
+      "Arxiv1701_04472.arch_transport": "∃ (x : List Bool) (y : List Bool) (_ : Arxiv1701_04472.ArchStep x y), True",
+      "Arxiv1701_04472.arch_chain_step": "∃ (i : ℕ), True",
+      "Arxiv1701_04472.arch_isGeneratedBy": "True",
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": "True",
+      "Arxiv1701_04472.not_conjecture_9": "True"
+    },
+    "witnesses": {
+      "Arxiv1701_04472.arch_aperiodic": [],
+      "Arxiv1701_04472.arch_chain_step": [],
+      "Arxiv1701_04472.arch_column": [],
+      "Arxiv1701_04472.arch_excludes_phi": [],
+      "Arxiv1701_04472.arch_fixed": [],
+      "Arxiv1701_04472.arch_isGeneralizedPseudostandard": [],
+      "Arxiv1701_04472.arch_isGeneratedBy": [],
+      "Arxiv1701_04472.arch_not_sturmian": [],
+      "Arxiv1701_04472.arch_primitive": [],
+      "Arxiv1701_04472.arch_transport": [
+        "Arxiv1701_04472.Sanity.arch_transport_nonvacuous"
+      ],
+      "Arxiv1701_04472.im_anti": [
+        "Arxiv1701_04472.Sanity.im_anti_nonvacuous"
+      ],
+      "Arxiv1701_04472.not_conjecture_9": []
+    },
+    "surface": [
+      "Arxiv1701_04472.archH",
+      "Arxiv1701_04472.phi",
+      "Arxiv1701_04472.wordPow",
+      "Arxiv1701_04472.IsPrimitive",
+      "Arxiv1701_04472.applyMorphism",
+      "Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.IsFixedPoint",
+      "Arxiv1701_04472.pre",
+      "Arxiv1701_04472.IsPrefixOf",
+      "Arxiv1701_04472.Aperiodic",
+      "Arxiv1701_04472.EventuallyPeriodic",
+      "Arxiv1701_04472.IsStandardSturmian",
+      "Arxiv1701_04472.Antimorphism.R",
+      "Arxiv1701_04472.Antimorphism",
+      "Arxiv1701_04472.Antimorphism.E",
+      "Arxiv1701_04472.IsGeneratedBy",
+      "Arxiv1701_04472.IsClosure",
+      "Arxiv1701_04472.antiApply",
+      "Arxiv1701_04472.Antimorphism.rec",
+      "Arxiv1701_04472.other",
+      "Arxiv1701_04472.ArchStep",
+      "Arxiv1701_04472.archTheta",
+      "Arxiv1701_04472.archChain",
+      "Arxiv1701_04472.archDelta",
+      "Arxiv1701_04472.IsGeneralizedPseudostandard"
+    ],
+    "domain_model_surface": [
+      "Arxiv1701_04472.archH",
+      "Arxiv1701_04472.phi",
+      "Arxiv1701_04472.wordPow",
+      "Arxiv1701_04472.IsPrimitive",
+      "Arxiv1701_04472.applyMorphism",
+      "Arxiv1701_04472.archWord",
+      "Arxiv1701_04472.IsFixedPoint",
+      "Arxiv1701_04472.pre",
+      "Arxiv1701_04472.IsPrefixOf",
+      "Arxiv1701_04472.Aperiodic",
+      "Arxiv1701_04472.EventuallyPeriodic",
+      "Arxiv1701_04472.IsStandardSturmian",
+      "Arxiv1701_04472.Antimorphism",
+      "Arxiv1701_04472.IsGeneratedBy",
+      "Arxiv1701_04472.IsClosure",
+      "Arxiv1701_04472.antiApply",
+      "Arxiv1701_04472.other",
+      "Arxiv1701_04472.ArchStep",
+      "Arxiv1701_04472.archTheta",
+      "Arxiv1701_04472.archChain",
+      "Arxiv1701_04472.archDelta",
+      "Arxiv1701_04472.IsGeneralizedPseudostandard"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "Arxiv1701_04472.archTheta",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.archTheta",
+          "Arxiv1701_04472.Antimorphism.E"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archTheta",
+        "statement": "Arxiv1701_04472.archTheta 0 = Arxiv1701_04472.Antimorphism.E"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.wordPow"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_wordPow",
+        "statement": "Arxiv1701_04472.wordPow [true, false] 2 = [true, false, true, false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.phi"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_phi",
+        "statement": "Arxiv1701_04472.phi 1 false ≠ [true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism"
+        ],
+        "name": "Arxiv1701_04472.Sanity.im_anti_nonvacuous",
+        "statement": "∃ (x : Arxiv1701_04472.Antimorphism) (x : List Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsGeneratedBy",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isGeneratedBy",
+        "statement": "¬Arxiv1701_04472.IsGeneratedBy (fun (x : ℕ) => true) (fun (x : ℕ) => Arxiv1701_04472.Antimorphism.R) fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.applyMorphism",
+          "Arxiv1701_04472.phi"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_applyMorphism",
+        "statement": "Arxiv1701_04472.applyMorphism (Arxiv1701_04472.phi 1) [false] = [false, true, true, false]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.archWord"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archWord",
+        "statement": "Arxiv1701_04472.archWord 0 = false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.Antimorphism.E",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_antimorphism",
+        "statement": "Arxiv1701_04472.Antimorphism.E ≠ Arxiv1701_04472.Antimorphism.R"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.Aperiodic"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_aperiodic",
+        "statement": "¬Arxiv1701_04472.Aperiodic fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.ArchStep"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archStep",
+        "statement": "Arxiv1701_04472.ArchStep [false, true] [false, true, true, false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.applyMorphism",
+          "Arxiv1701_04472.phi"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_applyMorphism",
+        "statement": "Arxiv1701_04472.applyMorphism (Arxiv1701_04472.phi 1) [false] ≠ [true]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsGeneratedBy",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isGeneratedBy",
+        "statement": "Arxiv1701_04472.IsGeneratedBy (fun (x : ℕ) => false) (fun (x : ℕ) => Arxiv1701_04472.Antimorphism.R) fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.EventuallyPeriodic"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_eventuallyPeriodic",
+        "statement": "Arxiv1701_04472.EventuallyPeriodic fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.antiApply",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_antiApply",
+        "statement": "Arxiv1701_04472.antiApply Arxiv1701_04472.Antimorphism.R [false, true] ≠ [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.pre"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_pre",
+        "statement": "Arxiv1701_04472.pre (fun (x : ℕ) => false) 2 ≠ [true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.antiApply",
+          "Arxiv1701_04472.Antimorphism.E"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_antiApply",
+        "statement": "Arxiv1701_04472.antiApply Arxiv1701_04472.Antimorphism.E [false, true] = [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.archDelta"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archDelta",
+        "statement": "Arxiv1701_04472.archDelta 0 = false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsPrimitive"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isPrimitive",
+        "statement": "¬Arxiv1701_04472.IsPrimitive fun (x : Bool) => [false]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsGeneralizedPseudostandard"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isGeneralizedPseudostandard",
+        "statement": "Arxiv1701_04472.IsGeneralizedPseudostandard fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsStandardSturmian"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isStandardSturmian",
+        "statement": "¬Arxiv1701_04472.IsStandardSturmian fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.Aperiodic"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_aperiodic",
+        "statement": "Arxiv1701_04472.Aperiodic fun (n : ℕ) => decide (∃ k ≤ n, k * k = n)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.Antimorphism.E"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_antimorphism",
+        "statement": "∃ (t : Arxiv1701_04472.Antimorphism), t = Arxiv1701_04472.Antimorphism.E"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.archChain"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archChain",
+        "statement": "Arxiv1701_04472.archChain 0 ≠ []"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsFixedPoint"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isFixedPoint",
+        "statement": "¬Arxiv1701_04472.IsFixedPoint (fun (x : Bool) => [true]) fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.EventuallyPeriodic"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_eventuallyPeriodic",
+        "statement": "¬Arxiv1701_04472.EventuallyPeriodic fun (n : ℕ) => decide (∃ k ≤ n, k * k = n)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.archH"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archH",
+        "statement": "Arxiv1701_04472.archH false ≠ Arxiv1701_04472.archH true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.other",
+          "Arxiv1701_04472.Antimorphism.R",
+          "Arxiv1701_04472.Antimorphism.E"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_other",
+        "statement": "Arxiv1701_04472.other Arxiv1701_04472.Antimorphism.R = Arxiv1701_04472.Antimorphism.E"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.archTheta",
+          "Arxiv1701_04472.Antimorphism.E"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archTheta",
+        "statement": "Arxiv1701_04472.archTheta 1 ≠ Arxiv1701_04472.Antimorphism.E"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.ArchStep"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archStep",
+        "statement": "¬Arxiv1701_04472.ArchStep [] [false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.archChain"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archChain",
+        "statement": "Arxiv1701_04472.archChain 0 = [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.Antimorphism",
+          "Arxiv1701_04472.other",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_other",
+        "statement": "Arxiv1701_04472.other Arxiv1701_04472.Antimorphism.R ≠ Arxiv1701_04472.Antimorphism.R"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsStandardSturmian"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isStandardSturmian",
+        "statement": "∃ (u : ℕ → Bool), Arxiv1701_04472.IsStandardSturmian u"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsClosure",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isClosure",
+        "statement": "¬Arxiv1701_04472.IsClosure Arxiv1701_04472.Antimorphism.R [false, true] [false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.wordPow"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_wordPow",
+        "statement": "Arxiv1701_04472.wordPow [true, false] 2 ≠ [true]"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsPrimitive",
+          "Arxiv1701_04472.phi"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isPrimitive",
+        "statement": "Arxiv1701_04472.IsPrimitive (Arxiv1701_04472.phi 1)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsPrefixOf"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isPrefixOf",
+        "statement": "Arxiv1701_04472.IsPrefixOf [false, false] fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsGeneralizedPseudostandard"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isGeneralizedPseudostandard",
+        "statement": "¬Arxiv1701_04472.IsGeneralizedPseudostandard fun (n : ℕ) => decide (0 < n)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.archDelta"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archDelta",
+        "statement": "Arxiv1701_04472.archDelta 1 ≠ false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.ArchStep"
+        ],
+        "name": "Arxiv1701_04472.Sanity.arch_transport_nonvacuous",
+        "statement": "∃ (x : List Bool) (y : List Bool) (_ : Arxiv1701_04472.ArchStep x y), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.archH"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_archH",
+        "statement": "Arxiv1701_04472.archH false = [false, true, true, false, true, true, false, true, false, false, true, false, false, true]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.IsPrefixOf"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_isPrefixOf",
+        "statement": "¬Arxiv1701_04472.IsPrefixOf [true] fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsFixedPoint"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isFixedPoint",
+        "statement": "Arxiv1701_04472.IsFixedPoint (fun (x : Bool) => [false]) fun (x : ℕ) => false"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.phi"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_phi",
+        "statement": "Arxiv1701_04472.phi 1 false = [false, true, true, false]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "Arxiv1701_04472.archWord"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_neg_archWord",
+        "statement": "Arxiv1701_04472.archWord 1 ≠ false"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.IsClosure",
+          "Arxiv1701_04472.Antimorphism.R"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_isClosure",
+        "statement": "Arxiv1701_04472.IsClosure Arxiv1701_04472.Antimorphism.R [false, true, true] [false, true, true, false]"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "Arxiv1701_04472.pre"
+        ],
+        "name": "Arxiv1701_04472.Sanity.sanity_pos_pre",
+        "statement": "Arxiv1701_04472.pre (fun (x : ℕ) => false) 2 = [false, false]"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "Arxiv1701_04472.Sanity.sanity_pos_antiApply",
+        "Arxiv1701_04472.Sanity.sanity_pos_aperiodic",
+        "Arxiv1701_04472.Sanity.sanity_pos_applyMorphism",
+        "Arxiv1701_04472.Sanity.sanity_pos_archChain",
+        "Arxiv1701_04472.Sanity.sanity_pos_archDelta",
+        "Arxiv1701_04472.Sanity.sanity_pos_archH",
+        "Arxiv1701_04472.Sanity.sanity_pos_archStep",
+        "Arxiv1701_04472.Sanity.sanity_pos_archTheta",
+        "Arxiv1701_04472.Sanity.sanity_pos_archWord",
+        "Arxiv1701_04472.Sanity.sanity_pos_eventuallyPeriodic",
+        "Arxiv1701_04472.Sanity.sanity_pos_isClosure",
+        "Arxiv1701_04472.Sanity.sanity_pos_isFixedPoint",
+        "Arxiv1701_04472.Sanity.sanity_pos_isGeneralizedPseudostandard",
+        "Arxiv1701_04472.Sanity.sanity_pos_isGeneratedBy",
+        "Arxiv1701_04472.Sanity.sanity_pos_isPrefixOf",
+        "Arxiv1701_04472.Sanity.sanity_pos_isPrimitive",
+        "Arxiv1701_04472.Sanity.sanity_pos_isStandardSturmian",
+        "Arxiv1701_04472.Sanity.sanity_pos_other",
+        "Arxiv1701_04472.Sanity.sanity_pos_phi",
+        "Arxiv1701_04472.Sanity.sanity_pos_pre",
+        "Arxiv1701_04472.Sanity.sanity_pos_wordPow"
+      ],
+      "negative": [
+        "Arxiv1701_04472.Sanity.sanity_neg_antiApply",
+        "Arxiv1701_04472.Sanity.sanity_neg_aperiodic",
+        "Arxiv1701_04472.Sanity.sanity_neg_applyMorphism",
+        "Arxiv1701_04472.Sanity.sanity_neg_archChain",
+        "Arxiv1701_04472.Sanity.sanity_neg_archDelta",
+        "Arxiv1701_04472.Sanity.sanity_neg_archH",
+        "Arxiv1701_04472.Sanity.sanity_neg_archStep",
+        "Arxiv1701_04472.Sanity.sanity_neg_archTheta",
+        "Arxiv1701_04472.Sanity.sanity_neg_archWord",
+        "Arxiv1701_04472.Sanity.sanity_neg_eventuallyPeriodic",
+        "Arxiv1701_04472.Sanity.sanity_neg_isClosure",
+        "Arxiv1701_04472.Sanity.sanity_neg_isFixedPoint",
+        "Arxiv1701_04472.Sanity.sanity_neg_isGeneralizedPseudostandard",
+        "Arxiv1701_04472.Sanity.sanity_neg_isGeneratedBy",
+        "Arxiv1701_04472.Sanity.sanity_neg_isPrefixOf",
+        "Arxiv1701_04472.Sanity.sanity_neg_isPrimitive",
+        "Arxiv1701_04472.Sanity.sanity_neg_isStandardSturmian",
+        "Arxiv1701_04472.Sanity.sanity_neg_other",
+        "Arxiv1701_04472.Sanity.sanity_neg_phi",
+        "Arxiv1701_04472.Sanity.sanity_neg_pre",
+        "Arxiv1701_04472.Sanity.sanity_neg_wordPow"
+      ]
+    }
+  }
+}

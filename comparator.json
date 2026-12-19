@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv1701_04472.arch_primitive",
+    "Arxiv1701_04472.arch_fixed",
+    "Arxiv1701_04472.arch_column",
+    "Arxiv1701_04472.arch_aperiodic",
+    "Arxiv1701_04472.arch_not_sturmian",
+    "Arxiv1701_04472.arch_excludes_phi",
+    "Arxiv1701_04472.im_anti",
+    "Arxiv1701_04472.arch_transport",
+    "Arxiv1701_04472.arch_chain_step",
+    "Arxiv1701_04472.arch_isGeneratedBy",
+    "Arxiv1701_04472.arch_isGeneralizedPseudostandard",
+    "Arxiv1701_04472.not_conjecture_9"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

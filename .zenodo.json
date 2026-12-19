@@ -1,0 +1,61 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "title": "Refutation of Conjecture 9 of Dvořáková and Velká on Morphic Binary Generalized Pseudostandard Words",
+  "description": "Standalone Lean 4.35 + Mathlib formalization refuting Conjecture 9 of Ľubomíra Dvořáková and Tereza Velká (arXiv:1701.04472v1, p. 6; Integers 18 (2018), #A21, Conjecture 1). All 12 of 12 compared theorems are proved unconditionally (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 12 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only). The 14-uniform primitive morphism H = phi_2 o mu (0 |-> 01101101001001, 1 |-> 10010010110110) has an aperiodic, non-standard-Sturmian binary generalized pseudostandard fixed point not fixed by phi_k for any k >= 1. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1701-04472-fixed-points-morphisms",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "combinatorics on words",
+    "generalized pseudostandard words",
+    "primitive morphisms",
+    "fixed points",
+    "counterexample"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1701-04472-fixed-points-morphisms",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1701.04472",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1016/j.tcs.2006.07.009",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/S0304-3975(99)00320-5",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/j.tcs.2014.03.020",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.37236/4771",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.10657381",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+}

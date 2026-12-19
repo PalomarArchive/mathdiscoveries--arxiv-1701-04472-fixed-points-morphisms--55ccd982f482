@@ -1,0 +1,274 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [],
+          "name": "Arxiv1701_04472.Antimorphism.E",
+          "type": "Arxiv1701_04472.Antimorphism"
+        },
+        {
+          "arguments": [],
+          "name": "Arxiv1701_04472.Antimorphism.R",
+          "type": "Arxiv1701_04472.Antimorphism"
+        }
+      ],
+      "kind": "inductive",
+      "name": "Arxiv1701_04472.Antimorphism",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.Aperiodic",
+      "type": "(ℕ → Bool) → Prop",
+      "value": "fun (u : ℕ → Bool) => ¬Arxiv1701_04472.EventuallyPeriodic u"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.ArchStep",
+      "type": "List Bool → List Bool → Prop",
+      "value": "fun (x y : List Bool) =>\n  y.length ≤ 2 * x.length ∧ ∃ (t : Arxiv1701_04472.Antimorphism), Arxiv1701_04472.IsClosure t (x ++ [true]) y"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.EventuallyPeriodic",
+      "type": "(ℕ → Bool) → Prop",
+      "value": "fun (u : ℕ → Bool) => ∃ (N : ℕ) (p : ℕ), 0 < p ∧ ∀ (n : ℕ), N ≤ n → u (n + p) = u n"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsClosure",
+      "type": "Arxiv1701_04472.Antimorphism → List Bool → List Bool → Prop",
+      "value": "fun (t : Arxiv1701_04472.Antimorphism) (w p : List Bool) =>\n  w <+: p ∧\n    Arxiv1701_04472.antiApply t p = p ∧\n      ∀ (q : List Bool), w <+: q → Arxiv1701_04472.antiApply t q = q → p.length ≤ q.length"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsFixedPoint",
+      "type": "(Bool → List Bool) → (ℕ → Bool) → Prop",
+      "value": "fun (f : Bool → List Bool) (u : ℕ → Bool) =>\n  (∀ (n : ℕ), Arxiv1701_04472.IsPrefixOf (Arxiv1701_04472.applyMorphism f (Arxiv1701_04472.pre u n)) u) ∧\n    ∀ (m : ℕ), ∃ (n : ℕ), m ≤ (Arxiv1701_04472.applyMorphism f (Arxiv1701_04472.pre u n)).length"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsGeneralizedPseudostandard",
+      "type": "(ℕ → Bool) → Prop",
+      "value": "fun (u : ℕ → Bool) => ∃ (Δ : ℕ → Bool) (Θ : ℕ → Arxiv1701_04472.Antimorphism), Arxiv1701_04472.IsGeneratedBy Δ Θ u"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsGeneratedBy",
+      "type": "(ℕ → Bool) → (ℕ → Arxiv1701_04472.Antimorphism) → (ℕ → Bool) → Prop",
+      "value": "fun (Δ : ℕ → Bool) (Θ : ℕ → Arxiv1701_04472.Antimorphism) (u : ℕ → Bool) =>\n  ∃ (w : ℕ → List Bool),\n    w 0 = [] ∧\n      (∀ (n : ℕ), Arxiv1701_04472.IsClosure (Θ n) (w n ++ [Δ n]) (w (n + 1))) ∧\n        ∀ (n : ℕ), Arxiv1701_04472.IsPrefixOf (w n) u"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsPrefixOf",
+      "type": "List Bool → (ℕ → Bool) → Prop",
+      "value": "fun (w : List Bool) (u : ℕ → Bool) => w = Arxiv1701_04472.pre u w.length"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsPrimitive",
+      "type": "(Bool → List Bool) → Prop",
+      "value": "fun (f : Bool → List Bool) => ∃ (n : ℕ), 0 < n ∧ ∀ (a b : Bool), b ∈ (Arxiv1701_04472.applyMorphism f)^[n] [a]"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.IsStandardSturmian",
+      "type": "(ℕ → Bool) → Prop",
+      "value": "fun (u : ℕ → Bool) =>\n  Arxiv1701_04472.Aperiodic u ∧\n    ∃ (Δ : ℕ → Bool), Arxiv1701_04472.IsGeneratedBy Δ (fun (x : ℕ) => Arxiv1701_04472.Antimorphism.R) u"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.antiApply",
+      "type": "Arxiv1701_04472.Antimorphism → List Bool → List Bool",
+      "value": "fun (x : Arxiv1701_04472.Antimorphism) (x_1 : List Bool) =>\n  match x, x_1 with\n  | Arxiv1701_04472.Antimorphism.E, w => (List.map (fun (b : Bool) => !b) w).reverse\n  | Arxiv1701_04472.Antimorphism.R, w => w.reverse"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv1701_04472.applyMorphism.eq_1",
+          "statement": "∀ (f : Bool → List Bool), Arxiv1701_04472.applyMorphism f [] = []"
+        },
+        {
+          "name": "Arxiv1701_04472.applyMorphism.eq_2",
+          "statement": "∀ (f : Bool → List Bool) (a : Bool) (w : List Bool), Arxiv1701_04472.applyMorphism f (a :: w) = f a ++ Arxiv1701_04472.applyMorphism f w"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv1701_04472.applyMorphism",
+      "type": "(Bool → List Bool) → List Bool → List Bool",
+      "value": "fun (f : Bool → List Bool) (x : List Bool) => List.brecOn x (Arxiv1701_04472.applyMorphism._f f)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv1701_04472.archChain.eq_1",
+          "statement": "Arxiv1701_04472.archChain 0 = [false, true]"
+        },
+        {
+          "name": "Arxiv1701_04472.archChain.eq_2",
+          "statement": "Arxiv1701_04472.archChain 1 = [false, true, true, false]"
+        },
+        {
+          "name": "Arxiv1701_04472.archChain.eq_3",
+          "statement": "Arxiv1701_04472.archChain 2 = Arxiv1701_04472.phi 2 false"
+        },
+        {
+          "name": "Arxiv1701_04472.archChain.eq_4",
+          "statement": "Arxiv1701_04472.archChain 3 = Arxiv1701_04472.archH false"
+        },
+        {
+          "name": "Arxiv1701_04472.archChain.eq_5",
+          "statement": "∀ (n : ℕ), Arxiv1701_04472.archChain n.succ.succ.succ.succ = Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH (Arxiv1701_04472.archChain n)"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv1701_04472.archChain",
+      "type": "ℕ → List Bool",
+      "value": "fun (x : ℕ) => Nat.brecOn x Arxiv1701_04472.archChain._f"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.archDelta",
+      "type": "ℕ → Bool",
+      "value": "fun (x : ℕ) =>\n  match x with\n  | 0 => false\n  | n.succ => true"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.archH",
+      "type": "Bool → List Bool",
+      "value": "fun (b : Bool) => Arxiv1701_04472.phi 2 b ++ Arxiv1701_04472.phi 2 !b"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.archTheta",
+      "type": "ℕ → Arxiv1701_04472.Antimorphism",
+      "value": "fun (x : ℕ) =>\n  match x with\n  | 0 => Arxiv1701_04472.Antimorphism.E\n  | n.succ =>\n    match n % 8 with\n    | 0 => Arxiv1701_04472.Antimorphism.R\n    | 1 => Arxiv1701_04472.Antimorphism.R\n    | 2 => Arxiv1701_04472.Antimorphism.E\n    | 3 => Arxiv1701_04472.Antimorphism.R\n    | 4 => Arxiv1701_04472.Antimorphism.E\n    | 5 => Arxiv1701_04472.Antimorphism.E\n    | 6 => Arxiv1701_04472.Antimorphism.R\n    | x => Arxiv1701_04472.Antimorphism.E"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.archWord",
+      "type": "ℕ → Bool",
+      "value": "fun (n : ℕ) => List.foldr (fun (d : ℕ) (b : Bool) => (Arxiv1701_04472.archH b)[d]?.getD false) false (Nat.digits 14 n)"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.other",
+      "type": "Arxiv1701_04472.Antimorphism → Arxiv1701_04472.Antimorphism",
+      "value": "fun (x : Arxiv1701_04472.Antimorphism) =>\n  match x with\n  | Arxiv1701_04472.Antimorphism.R => Arxiv1701_04472.Antimorphism.E\n  | Arxiv1701_04472.Antimorphism.E => Arxiv1701_04472.Antimorphism.R"
+    },
+    {
+      "kind": "def",
+      "name": "Arxiv1701_04472.phi",
+      "type": "ℕ → Bool → List Bool",
+      "value": "fun (k : ℕ) (x : Bool) =>\n  match x with\n  | false => false :: Arxiv1701_04472.wordPow [true, true, false] k\n  | true => true :: Arxiv1701_04472.wordPow [false, false, true] k"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv1701_04472.pre.eq_1",
+          "statement": "∀ (u : ℕ → Bool), Arxiv1701_04472.pre u 0 = []"
+        },
+        {
+          "name": "Arxiv1701_04472.pre.eq_2",
+          "statement": "∀ (u : ℕ → Bool) (n : ℕ), Arxiv1701_04472.pre u n.succ = Arxiv1701_04472.pre u n ++ [u n]"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv1701_04472.pre",
+      "type": "(ℕ → Bool) → ℕ → List Bool",
+      "value": "fun (u : ℕ → Bool) (x : ℕ) => Nat.brecOn x (Arxiv1701_04472.pre._f u)"
+    },
+    {
+      "equations": [
+        {
+          "name": "Arxiv1701_04472.wordPow.eq_1",
+          "statement": "∀ (v : List Bool), Arxiv1701_04472.wordPow v 0 = []"
+        },
+        {
+          "name": "Arxiv1701_04472.wordPow.eq_2",
+          "statement": "∀ (v : List Bool) (n : ℕ), Arxiv1701_04472.wordPow v n.succ = v ++ Arxiv1701_04472.wordPow v n"
+        }
+      ],
+      "kind": "def",
+      "name": "Arxiv1701_04472.wordPow",
+      "type": "List Bool → ℕ → List Bool",
+      "value": "fun (v : List Bool) (x : ℕ) => Nat.brecOn x (Arxiv1701_04472.wordPow._f v)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "Arxiv1701_04472.archTheta",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "Arxiv1701_04472.arch_aperiodic",
+      "statement": "Arxiv1701_04472.Aperiodic Arxiv1701_04472.archWord",
+      "statement_sha256": "c918332f7b348362a9ffe71289e202ff2ca01cd64a4ffa473b9e276abcbb5cf8"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_chain_step",
+      "statement": "∀ (i : ℕ), (Arxiv1701_04472.archChain (i + 1)).length ≤ 2 * (Arxiv1701_04472.archChain i).length ∧ Arxiv1701_04472.IsClosure (Arxiv1701_04472.archTheta (i + 1)) (Arxiv1701_04472.archChain i ++ [true]) (Arxiv1701_04472.archChain (i + 1))",
+      "statement_sha256": "193660ecfe314cc595dfbe952f983c554b54a00b4aa854385199d6a20e8160ec"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_column",
+      "statement": "∀ (n : ℕ), Arxiv1701_04472.archWord (14 * n) = Arxiv1701_04472.archWord n ∧ Arxiv1701_04472.archWord (14 * n + 7) = !Arxiv1701_04472.archWord n",
+      "statement_sha256": "780ac9aa84bee62e63647697fb35f31fcc948c945ba5ec9a040094a7898942e8"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_excludes_phi",
+      "statement": "¬∃ (k : ℕ), 1 ≤ k ∧ Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) Arxiv1701_04472.archWord",
+      "statement_sha256": "b74ca8045d35f277413cd399719c0c2cece4ddfaa3efe56b0ef02552001095d9"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_fixed",
+      "statement": "Arxiv1701_04472.IsFixedPoint Arxiv1701_04472.archH Arxiv1701_04472.archWord",
+      "statement_sha256": "aa7a0bf452654857cf1961d1f9e0665f4e15629675c8d3bd38f3ee5d412b7204"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_isGeneralizedPseudostandard",
+      "statement": "Arxiv1701_04472.IsGeneralizedPseudostandard Arxiv1701_04472.archWord",
+      "statement_sha256": "5e1b50f4e3f202c676870e7b264de03cf9c5c81c08106952a6fddfd85c315ac3"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_isGeneratedBy",
+      "statement": "Arxiv1701_04472.IsGeneratedBy Arxiv1701_04472.archDelta Arxiv1701_04472.archTheta Arxiv1701_04472.archWord",
+      "statement_sha256": "f68a50078c9acbbc3e363130074df3129cd8582849ba23a807b22a69694030de"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_not_sturmian",
+      "statement": "¬Arxiv1701_04472.IsStandardSturmian Arxiv1701_04472.archWord",
+      "statement_sha256": "b3c3452a45a4e03032d4dc4cc80cfe2f0bd1095f9cb3f342607ffa577257f333"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_primitive",
+      "statement": "Arxiv1701_04472.IsPrimitive Arxiv1701_04472.archH",
+      "statement_sha256": "7f0d627dfe31cd3ead00b6b6292d46bbf2f7c9f4eee4ab8725b650e614708f9c"
+    },
+    {
+      "name": "Arxiv1701_04472.arch_transport",
+      "statement": "∀ (x y : List Bool), Arxiv1701_04472.ArchStep x y → Arxiv1701_04472.ArchStep (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH x) (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH y)",
+      "statement_sha256": "0abdbf74e91cd6eec6729df16f01f32d439cd320ffacf566ee554410cea86a4c"
+    },
+    {
+      "name": "Arxiv1701_04472.im_anti",
+      "statement": "∀ (t : Arxiv1701_04472.Antimorphism) (s : List Bool), Arxiv1701_04472.antiApply (Arxiv1701_04472.other t) (Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH s) = Arxiv1701_04472.applyMorphism Arxiv1701_04472.archH (Arxiv1701_04472.antiApply t s)",
+      "statement_sha256": "c2b128b7d06713d7a835bd727c958afe978ade3b575679b0ab6d6e163ae375a7"
+    },
+    {
+      "name": "Arxiv1701_04472.not_conjecture_9",
+      "statement": "¬∀ (u : ℕ → Bool), Arxiv1701_04472.IsGeneralizedPseudostandard u → Arxiv1701_04472.Aperiodic u → ¬Arxiv1701_04472.IsStandardSturmian u → (∃ (f : Bool → List Bool), Arxiv1701_04472.IsPrimitive f ∧ Arxiv1701_04472.IsFixedPoint f u) → ∃ (k : ℕ), 1 ≤ k ∧ Arxiv1701_04472.IsFixedPoint (Arxiv1701_04472.phi k) u",
+      "statement_sha256": "f97f0d4aa7e4f39312d36852bc62dffb04803dc65c01347c227182337b53699f"
+    }
+  ]
+}
