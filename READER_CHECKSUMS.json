@@ -30,8 +30,8 @@
       "path": "CITATION.cff",
       "source_sha256": "214d75b97b449a0fd498c01fec212cd9d011510afc67cc6ec818b9a94df42475",
       "source_lines": 11,
-      "reader_sha256": "14085811f4e90f65dcd1a32378954b008b62d6b82c04f350c02fd11c7ced4b2f",
-      "reader_lines": 10,
+      "reader_sha256": "da09a329cde35ebdb022effcc82b4cef72efbcdaf87b77daa69000fdff46b094",
+      "reader_lines": 11,
       "summary": "standalone reader metadata export"
     },
     {
